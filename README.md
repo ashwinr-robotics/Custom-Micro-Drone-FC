@@ -1,14 +1,8 @@
 # Custom Micro Drone Flight Controller
 
-A fully custom-built micro-drone flight control system — designed, coded, and assembled from scratch, with LiDAR-based obstacle avoidance and wall detection/repelling for autonomous indoor flight.
+A fully custom-built micro-drone Flight Control system with a custom-built Electronic Speed Controller — designed, coded, and assembled from scratch, with LiDAR-based obstacle avoidance and wall detection/repelling for autonomous indoor flight.
 
 This project covers the complete stack: embedded firmware, IMU/barometer sensor input, custom motor control hardware, and real-time PID-based stabilization — built and flown as a working physical prototype, not a simulation.
-
-## Demo
-
-[Add your demo video link or embed here]
-
-![Drone Photo](docs/photos/drone.jpg)
 
 ## Highlights
 
@@ -19,32 +13,11 @@ This project covers the complete stack: embedded firmware, IMU/barometer sensor 
 - **Stabilization** — real-time **PID control loop** taking direct sensor input to stabilize flight
 - **Full firmware** — written and flashed on the ESP32-S3, controlling sensor reads, PID computation, and motor output end-to-end
 
-## Hardware Stack
-
-| Component | Detail |
-|---|---|
-| MCU | ESP32-S3 Zero |
-| IMU | MPU6050 |
-| Barometer | BMP388 |
-| Obstacle Sensor | TF-Luna LiDAR |
-| Motors | 4x 8250 coreless motors |
-| ESC | Custom-built (SS14 Schottky diode, A09T MOSFET) |
-| Control | PID stabilization, raw sensor input |
 
 ## Why This Project
 
 Built to understand the full pipeline of autonomous flight from the ground up — raw sensor data, real-time control loops, custom power electronics, and physical flight behavior — rather than relying on existing flight controller firmware. Every layer, from the ESC circuit to the obstacle-avoidance logic, was designed and built independently.
 
-## Project Structure
-
-```
-├── firmware/          # ESP32-S3 flight controller code (PlatformIO)
-├── docs/
-│   ├── wiring-diagram.png
-│   └── photos/
-├── media/
-│   └── demo-video.mp4 (or link)
-└── README.md
 ```
 
 ## Status
@@ -54,4 +27,6 @@ Actively developed — open to feedback, collaboration, and freelance/project in
 ## Contact
 
 Ashwin | Robotics & Automation Engineering
-[LinkedIn] · [Email] · [GitHub]
+LinkedIn - www.linkedin.com/in/ashwin-ramesh-b51647271
+Email - ashwinr.offhandles@gmail.com
+GitHub - ashwinr-robotics
